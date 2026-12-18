@@ -1,0 +1,17 @@
+{
+  "name": "api-webhook-delivery-hmac",
+  "displayName": "Outbound Webhook Delivery, HMAC Signing, and Exponential Backoff (Gửi Outbound Webhook, Ký HMAC và Exponential Backoff)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-webhook-delivery-hmac",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Outbound Webhook Delivery, HMAC Signing, and Exponential Backoff | Gửi Outbound Webhook, Ký HMAC và Exponential Backoff - Xây dựng hệ thống gửi webhook tin cậy với chữ ký HMAC-SHA256",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-webhook-delivery-hmac (Gửi Outbound Webhook, Ký HMAC và Exponential Backoff) to my current task",
+    "Validate inputs and checklist for api-webhook-delivery-hmac"
+  ]
+}
